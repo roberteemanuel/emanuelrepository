@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: nexusdesk-relay
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python relay_entry.py
+    healthCheckPath: /
